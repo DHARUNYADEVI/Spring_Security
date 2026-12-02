@@ -129,6 +129,7 @@ Find the generated password in the IntelliJ Run console.
 - JWT authentication.
 
 ## Output
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0e0addd9-baea-45fb-b9ee-11d30b58220c" />
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9e331f23-b3e2-405c-9951-b73a2797391c" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0e0addd9-baea-45fb-b9ee-11d30b58220c" />
